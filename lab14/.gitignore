@@ -1,0 +1,11 @@
+node_modules/
+.env
+student_3.txt
+project_3/
+report_3.json
+data_3.txt
+processed_3.txt
+source_3/
+backup_3/
+sync_report_3.txt
+.DS_Store
