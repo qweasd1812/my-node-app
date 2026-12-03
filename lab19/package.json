@@ -1,0 +1,14 @@
+{
+  "name": "lab19",
+  "version": "1.0.0",
+  "description": "Lab 19 - Node.js Events module",
+  "main": "events-basic.js",
+  "scripts": {
+    "task1": "node events-basic.js",
+    "task2": "node events-once.js",
+    "task3": "node events-class.js",
+    "task4": "node events-advanced.js",
+    "task5": "node event-bus.js"
+  },
+  "license": "ISC"
+}

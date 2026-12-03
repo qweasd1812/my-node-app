@@ -1,0 +1,19 @@
+{
+  "name": "lab15",
+  "version": "1.0.0",
+  "description": "Lab 15 - Koa.js Web Server and REST API",
+  "main": "task1.js",
+  "scripts": {
+    "task1": "node task1.js",
+    "task2": "node task2.js",
+    "task3": "node task3.js",
+    "task4": "node task4.js",
+    "task5": "node task5.js"
+  },
+  "dependencies": {
+    "@koa/router": "^12.0.1",
+    "koa": "^2.15.3",
+    "koa-bodyparser": "^4.4.1"
+  },
+  "license": "ISC"
+}

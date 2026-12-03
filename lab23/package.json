@@ -1,0 +1,23 @@
+{
+  "name": "lab23",
+  "version": "1.0.0",
+  "description": "Lab 23 - MongoDB and Node.js",
+  "main": "app.js",
+  "scripts": {
+    "start": "node app.js",
+    "task1": "node mongodb-connect.js",
+    "task2": "node mongodb-crud.js",
+    "task3": "node mongodb-advanced.js",
+    "task4": "node mongodb-transactions.js",
+    "task5": "node app.js"
+  },
+  "dependencies": {
+    "@koa/router": "^12.0.1",
+    "dotenv": "^16.4.5",
+    "koa": "^2.15.3",
+    "koa-bodyparser": "^4.4.1",
+    "mongodb": "^6.10.0",
+    "ws": "^8.18.0"
+  },
+  "license": "ISC"
+}
