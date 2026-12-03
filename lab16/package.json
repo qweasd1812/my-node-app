@@ -1,0 +1,19 @@
+{
+  "name": "lab16",
+  "version": "1.0.0",
+  "description": "Lab 16 - Express.js Web Server and REST API",
+  "main": "task1.js",
+  "scripts": {
+    "task1": "node task1.js",
+    "task2": "node task2.js",
+    "task3": "node task3.js",
+    "task4": "node task4.js",
+    "task5": "node task5.js"
+  },
+  "dependencies": {
+    "compression": "^1.7.4",
+    "express": "^4.21.1",
+    "jsonwebtoken": "^9.0.2"
+  },
+  "license": "ISC"
+}
