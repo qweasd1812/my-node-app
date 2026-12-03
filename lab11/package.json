@@ -1,0 +1,12 @@
+{
+  "name": "lab11",
+  "version": "1.0.0",
+  "description": "Lab 11 - Node.js and NPM setup",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "task1": "node task1.js",
+    "task2": "node index.js"
+  },
+  "license": "ISC"
+}
