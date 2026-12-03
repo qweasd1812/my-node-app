@@ -121,7 +121,7 @@ function handleRequest(req, res) {
 
 const appHandler = (req, res) => runMiddlewares(req, res, handleRequest);
 
-const pems = selfsigned.generate([{ name: 'commonName', value: 'localhost' }], { days: 30 });
+const pems = selfsigned.generate([{ name: 'commonName', value: 'localhost' }], { days: 30, keySize: 2048 });
 const httpServer = http.createServer(appHandler);
 const httpsServer = https.createServer({ key: pems.private, cert: pems.cert }, appHandler);
 
