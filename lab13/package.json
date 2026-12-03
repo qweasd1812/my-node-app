@@ -1,0 +1,13 @@
+{
+  "name": "lab13",
+  "version": "1.0.0",
+  "description": "Lab 13 - Callbacks and Promises",
+  "main": "test-promises.js",
+  "scripts": {
+    "task1": "node test-callbacks.js",
+    "task2": "node test-promises.js",
+    "task3": "node test-hybrid.js",
+    "task4": "node benchmark.js"
+  },
+  "license": "ISC"
+}
