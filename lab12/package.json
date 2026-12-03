@@ -1,0 +1,15 @@
+{
+  "name": "lab12",
+  "version": "1.0.0",
+  "description": "Lab 12 - EventEmitter, timers and event loop",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "task1": "node index.js",
+    "task2": "node index.js",
+    "task3": "node index.js",
+    "task4": "node event-loop-demo.js",
+    "task5": "node user-tracker.js"
+  },
+  "license": "ISC"
+}
