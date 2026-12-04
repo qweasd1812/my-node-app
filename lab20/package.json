@@ -1,0 +1,17 @@
+{
+  "name": "lab20",
+  "version": "1.0.0",
+  "description": "Lab 20 - HTTP Request and Routing",
+  "main": "http-server.js",
+  "scripts": {
+    "task1": "node http-server.js",
+    "task2": "node http-headers.js",
+    "task3": "node http-body.js",
+    "task4": "node http-router.js",
+    "task5": "node http-advanced.js"
+  },
+  "dependencies": {
+    "selfsigned": "^2.4.1"
+  },
+  "license": "ISC"
+}
